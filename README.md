@@ -8,3 +8,5 @@
 -Run SVM_training_test_2.py 
 -Run Home.py
 
+
+#Made by Amit kumar Shaw
